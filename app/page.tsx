@@ -33,8 +33,8 @@ export default function Home() {
 
     const network = await provider.getNetwork();
 
-    if (Number(network.chainId) !== 31337) {
-      alert("Please switch to Anvil network");
+    if (Number(network.chainId) !== 11155111) {
+      alert("Please switch to Sepolia network");
       return;
     }
 
